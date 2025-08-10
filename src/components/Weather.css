@@ -67,3 +67,29 @@
     width: 26px;
     margin-top: 10px;
 }
+
+/* Loading and error states */
+.weather p {
+    color: #fff;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.error {
+    color: #ff6b6b !important;
+    background: rgba(255, 107, 107, 0.1);
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+/* Loading animation */
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.weather p:not(.error) {
+    animation: pulse 1.5s ease-in-out infinite;
+}
